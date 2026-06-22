@@ -1,0 +1,14 @@
+local player = game.Players.LocalPlayer
+local character = player.Character or player.CharacterAdded:Wait()
+local humanoidRootPart = character:WaitForChild("HumanoidRootPart")
+
+-- Siz bergan CFrame koordinatalari
+local targetCFrame = CFrame.new(
+    1116.38293, 215.48465, -68.6376266, -- Pozitsiya (X, Y, Z)
+    0, 0, 1,                            -- Aylanish matritsasi (Rotation matrix)
+    0, 1, -0, 
+    -1, 0, 0
+)
+
+-- Teleport qilish
+humanoidRootPart.CFrame = targetCFrame
